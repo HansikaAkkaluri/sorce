@@ -1,0 +1,24 @@
+<html>
+<head>
+<title>
+Registration form
+</title>
+</head>
+<body bgcolor="lightskyblue">
+<br>
+<form>
+<label>User name:</label>
+<input type="text" name="User name" size="10">
+<br><br>
+<label>password:</label>
+<input type="password" id="password" size="10">
+<br><br>
+<label>Phone Number:</label>
+<input type="text" name="country code" value="+91" size="2">
+<input type="text" name="phone" size="10">
+<br><br>
+<input type="button" value="submit">
+<input type="button" value="cancel">
+</form>
+</head>
+</html>
